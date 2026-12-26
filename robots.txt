@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elecatlasartisantoulon.netlify.app/sitemap.xml
